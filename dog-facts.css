@@ -1,0 +1,41 @@
+body {
+  background-color: rgb(76, 167, 144);
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.home-button {
+  padding: 12px 15px 12px 15px;
+  font-size: 20px;
+
+  border-radius: 5px;
+  border: none;
+
+  background-color: lightpink;
+  color: white;
+
+  transition: 
+    background-color, 0.75s;
+}
+
+.home-button:hover {
+  cursor: pointer;
+  background-color: white;
+  color: lightpink;
+}
+
+
+.body-box {
+  text-align: center;
+  background-color: lightpink;
+  padding: 15px, 15px, 15px, 15px;
+  display: flex;
+  border-radius: 5px;
+  border: 1px solid white;
+  margin-bottom: 15px;
+  color: black;
+}
